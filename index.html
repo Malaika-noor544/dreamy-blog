@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dreamy Blog</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+      color: #333;
+      padding: 0;
+      margin: 0;
+    }
+
+    header {
+      background-color: #fff;
+      padding: 1.5rem 3rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 0.5rem 0;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #5e60ce;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #4ea8de;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 1rem 2rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      color: #3a0ca3;
+      margin-bottom: 1rem;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #444;
+    }
+
+    .blog {
+      max-width: 1000px;
+      margin: 3rem auto;
+      padding: 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .post {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .post:hover {
+      transform: translateY(-5px);
+    }
+
+    .post img {
+      width: 100%;
+      height: auto;
+      border-radius: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .post h2 {
+      color: #3f37c9;
+      margin-bottom: 0.5rem;
+    }
+
+    .post p {
+      color: #555;
+    }
+
+    footer {
+      background-color: #fff;
+      padding: 2rem;
+      text-align: center;
+      color: #777;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+      margin-top: 2rem;
+    }
+
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Dreamy Blog</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Blog</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to Your Dreamy Escape</h1>
+    <p>Inspiring stories, beautiful thoughts, and calm reflections.</p>
+  </section>
+
+  <section class="blog">
+    <article class="post">
+      <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" alt="Peaceful nature scene">
+      <h2>Finding Peace in the Everyday</h2>
+      <p>Even amidst chaos, we can learn to find serenity in the small, gentle moments.</p>
+    </article>
+    <article class="post">
+      <img src="https://images.unsplash.com/photo-1483794344563-d27a8d18014e" alt="Girl with a book">
+      <h2>The Magic of Reading</h2>
+      <p>Books open portals to worlds within us. A cozy blanket, tea, and a novel are the perfect retreat.</p>
+    </article>
+    <article class="post">
+      <img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664" alt="Ocean horizon">
+      <h2>Why the Ocean Calms the Soul</h2>
+      <p>The rhythm of the waves teaches us patience, silence, and infinite depth.</p>
+    </article>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Dreamy Blog. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
